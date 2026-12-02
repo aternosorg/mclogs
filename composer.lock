@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ce485e0f630cbdb2eebcde026abe5a42",
+    "content-hash": "0bb6b1b609fc1f3db16c1c403f62d94e",
     "packages": [
         {
             "name": "aternos/codex",
@@ -47,7 +47,8 @@
                 "issues": "https://github.com/aternosorg/codex/issues",
                 "source": "https://github.com/aternosorg/codex/tree/v4.1.0"
             },
-            "time": "2026-01-21T14:12:19+00:00"
+            "time": "2026-01-21T14:12:19+00:00",
+            "published-time": "2026-01-21T14:13:06+00:00"
         },
         {
             "name": "aternos/codex-hytale",
@@ -96,20 +97,20 @@
         },
         {
             "name": "aternos/codex-minecraft",
-            "version": "v6.0.0",
+            "version": "v7.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/aternosorg/codex-minecraft.git",
-                "reference": "d7ff1388a7707d25b80d3104d27b38328021dea0"
+                "reference": "d08afa5e41018d7a2bb7520e3aa3193ce5216862"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/aternosorg/codex-minecraft/zipball/d7ff1388a7707d25b80d3104d27b38328021dea0",
-                "reference": "d7ff1388a7707d25b80d3104d27b38328021dea0",
+                "url": "https://api.github.com/repos/aternosorg/codex-minecraft/zipball/d08afa5e41018d7a2bb7520e3aa3193ce5216862",
+                "reference": "d08afa5e41018d7a2bb7520e3aa3193ce5216862",
                 "shasum": ""
             },
             "require": {
-                "aternos/codex": "^v4.1.0",
+                "aternos/codex": "^4.1.0",
                 "ext-json": "*",
                 "php": ">=8.4.0"
             },
@@ -130,15 +131,19 @@
                 {
                     "name": "Matthias",
                     "email": "matthias@aternos.org"
+                },
+                {
+                    "name": "Paul Vogel",
+                    "email": "paul@aternos.org"
                 }
             ],
             "description": "PHP library to read, parse, print and analyse Minecraft log files.",
             "support": {
                 "issues": "https://github.com/aternosorg/codex-minecraft/issues",
-                "source": "https://github.com/aternosorg/codex-minecraft/tree/v6.0.0"
+                "source": "https://github.com/aternosorg/codex-minecraft/tree/v7.0.0"
             },
-            "time": "2026-11-16T13:17:45+00:00",
-            "published-time": "2026-11-16T13:38:37+00:00"
+            "time": "2026-12-02T16:01:17+00:00",
+            "published-time": "2026-12-02T16:12:39+00:00"
         },
         {
             "name": "aternos/sherlock",
