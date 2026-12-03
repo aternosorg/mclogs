@@ -2,7 +2,7 @@
 
 namespace Aternos\Mclogs;
 
-use Aternos\Codex\Minecraft\Log\Minecraft\MinecraftLog;
+use Aternos\Codex\Minecraft\Log\MinecraftLog;
 
 class Detective extends \Aternos\Codex\Detective\Detective
 {
