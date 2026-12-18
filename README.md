@@ -63,7 +63,7 @@ There are a few more environment variables that can be set to modify the Franken
 ## Development setup
 ### Prerequisites
 * [Docker](https://www.docker.com/get-started/) and [Docker Compose](https://docs.docker.com/compose/install/)
-* [PHP 8.5+](https://www.php.net/downloads)
+* [PHP 8.6+](https://www.php.net/downloads)
 * [Composer](https://getcomposer.org/download/)
 
 ### Installation
