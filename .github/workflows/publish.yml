@@ -40,6 +40,8 @@ jobs:
           tags: |
             # Branch Name (e.g. 'two', 'main')
             type=ref,event=branch
+            # One tag per build of main (e.g. 'main-96')
+            type=raw,value=main-${{ github.run_number }},enable=${{ github.ref == 'refs/heads/main' }}
             # Full Version (e.g. '1.2.3')
             type=semver,pattern={{version}}
             # Major Version (e.g. '1')
